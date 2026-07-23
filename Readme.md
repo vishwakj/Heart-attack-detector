@@ -159,13 +159,13 @@ For queries and collaboration:
 
 # 👨‍💻 Author
 
-1.Vishwaradhyya K J
+Vishwaradhyya K J
 
-2.Keerthana S
+Keerthana S
 
-3.C M Nelovna
+C M Nelovna
 
-4.Munikrishna G M
+Munikrishna G M
 
 Computer Science Engineering (Data Science)
 
