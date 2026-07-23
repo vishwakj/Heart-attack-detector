@@ -96,6 +96,7 @@ ESP32 Microcontroller
 
 #Alert Notification with Location
 <img width="461" height="649" alt="image" src="https://github.com/user-attachments/assets/cc37958a-cddd-4cc3-8d10-6c8be481e877" />
+
 <img width="467" height="648" alt="image" src="https://github.com/user-attachments/assets/1f335603-7330-401e-9d7d-f9236bbac0b6" />
 
 
