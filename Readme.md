@@ -160,22 +160,17 @@ For queries and collaboration:
 # 👨‍💻 Author
 
 Vishwaradhyya K J
-
 Keerthana S
-
 C M Nelovna
-
 Munikrishna G M
 
 Computer Science Engineering (Data Science)
 
 *Guide* : Dr. Chandrappa (Associate Professor -CSE(DS) NCET)
 
-GitHub:  
-https://github.com/vishwakj
+GitHub:  https://github.com/vishwakj
 
-LinkidIn:
-www.linkedin.com/in/vishwaaradhyyakj
+LinkidIn:  www.linkedin.com/in/vishwaaradhyyakj
 
 ---
 
